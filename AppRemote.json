@@ -1,5 +1,5 @@
 {
-  "forceUpdate": turs,
+  "forceUpdate": true,
   "minVersionCode": 30,
   "message": "تحديث جديد متاح على Google Play! يرجى التحديث الآن للحصول على أسرع السيرفرات المجانية.",
   "updateUrl": "https://play.google.com/store/apps/details?id=YOUR_PACKAGE_NAME"
