@@ -1,6 +1,6 @@
 {
   "forceUpdate": true,
-  "minVersionCode": 30,
+  "minVersionCode": 1,
   "message": "تحديث جديد متاح على Google Play! يرجى التحديث الآن للحصول على أسرع السيرفرات المجانية.",
   "updateUrl": "https://play.google.com/store/apps/details?id=YOUR_PACKAGE_NAME"
 }
